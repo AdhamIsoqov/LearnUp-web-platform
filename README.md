@@ -185,8 +185,8 @@ Bu loyiha MIT litsenziyasi ostida tarqatiladi. Batafsil ma'lumot uchun [LICENSE]
 
 ## 📞 Aloqa
 
-- **Email**: info@learnup.uz
-- **Telefon**: +998 71 123 45 67
+- **Email**: adham29.09.2004@gmail.com
+- **Telefon**: +998 (93 306 09 29)
 - **Manzil**: Toshkent shahri, O'zbekiston
 
 ## 🙏 Minnatdorchilik
