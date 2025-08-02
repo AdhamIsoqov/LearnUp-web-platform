@@ -61,7 +61,7 @@ src/
 ### O'rnatish
 ```bash
 # Repositoryni klonlash
-git clone https://github.com/your-username/learnup-web-platform.git
+git clone https://github.com/AdhamIsoqov/LearnUp-web-platform.git
 cd learnup-web-platform
 
 # Bog'liqliklarni o'rnatish
